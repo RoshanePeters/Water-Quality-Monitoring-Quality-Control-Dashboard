@@ -9,7 +9,8 @@ can you desrcibe my dashbaord for github
 
 An interactive Power BI dashboard for tracking field QC blank results across water quality monitoring programs. It gives a weekly view of how often blanks are returning hits, so contamination or sampling issues are caught early.
 
-![Dashboard overview](images/dashboard.png)
+<img width="2048" height="1112" alt="{04078DFF-235A-4697-821D-3E2B65DD786E}" src="https://github.com/user-attachments/assets/6225a6a0-9c25-45c6-8bb8-81ef62019465" />
+
 
 ## Purpose
 

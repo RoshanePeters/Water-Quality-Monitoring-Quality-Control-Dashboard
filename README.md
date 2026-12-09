@@ -3,9 +3,6 @@ A Water Quality Dashboard designed for the Water Quality Monitoring (WQM) Qualit
 # Water Quality QC Monitoring Dashboard
 
 
-can you desrcibe my dashbaord for github
-
-
 
 An interactive Power BI dashboard for tracking field QC blank results across water quality monitoring programs. It gives a weekly view of how often blanks are returning hits, so contamination or sampling issues are caught early.
 
